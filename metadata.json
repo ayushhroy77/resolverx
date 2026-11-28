@@ -1,0 +1,6 @@
+{
+  "name": "ResolveX",
+  "description": "AI customer complaint classification and triage workbench for e-commerce resolution teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

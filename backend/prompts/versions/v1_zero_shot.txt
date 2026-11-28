@@ -1,0 +1,2 @@
+Classify the customer complaint. Return JSON with fields: category, intent,
+sentiment, severity, escalation_required, confidence.
